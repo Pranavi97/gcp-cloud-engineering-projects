@@ -1,0 +1,121 @@
+usage_date,project_id,service,sku,region,usage_amount,cost,credits,currency
+2026-11-01,project-alpha,Cloud Run,CPU Allocation,us-east1,255.41,22.99,0.0,USD
+2026-11-02,project-data,Compute Engine,VM Instance,asia-south1,94.96,39.88,0.0,USD
+2026-11-03,project-beta,Compute Engine,VM Instance,us-central1,312.56,131.28,0.0,USD
+2026-11-03,project-data,BigQuery,Streaming Insert,europe-west1,39.13,7.04,1.06,USD
+2026-11-04,project-alpha,Cloud SQL,Instance vCPU,us-east1,136.0,74.8,0.0,USD
+2026-11-04,project-beta,BigQuery,Streaming Insert,us-central1,391.71,70.51,10.58,USD
+2026-11-04,project-beta,Cloud Storage,Network Egress,europe-west1,47.16,1.65,0.0,USD
+2026-11-04,project-data,Compute Engine,Persistent Disk,us-central1,6.76,2.84,0.0,USD
+2026-11-05,project-beta,Compute Engine,Persistent Disk,us-central1,428.38,179.92,0.0,USD
+2026-11-05,project-beta,GKE,Node Compute,us-central1,471.09,146.04,14.6,USD
+2026-11-05,project-beta,GKE,Persistent Volume,us-central1,418.12,129.62,12.96,USD
+2026-11-05,project-data,Cloud Run,Requests,us-east1,360.58,32.45,1.62,USD
+2026-11-06,project-data,GKE,Cluster Management,us-east1,68.55,21.25,1.06,USD
+2026-11-06,project-gamma,Cloud SQL,SSD Storage,europe-west1,290.79,159.93,23.99,USD
+2026-11-07,project-data,Compute Engine,VM Instance,europe-west1,424.51,178.29,17.83,USD
+2026-11-08,project-beta,Cloud Run,Memory Allocation,europe-west1,475.27,42.77,2.14,USD
+2026-11-08,project-beta,Cloud Storage,Network Egress,asia-south1,300.22,10.51,0.53,USD
+2026-11-08,project-data,Cloud SQL,SSD Storage,us-east1,388.97,213.93,10.7,USD
+2026-11-08,project-gamma,Compute Engine,VM Instance,us-east1,74.07,31.11,0.0,USD
+2026-11-08,project-gamma,GKE,Persistent Volume,europe-west1,60.22,18.67,0.93,USD
+2026-11-09,project-alpha,BigQuery,Analysis,us-east1,139.81,25.17,2.52,USD
+2026-11-09,project-alpha,Cloud Run,Requests,us-east1,235.19,21.17,0.0,USD
+2026-11-09,project-beta,Cloud Storage,Nearline Storage,us-east1,354.68,12.41,0.0,USD
+2026-11-09,project-data,Cloud Storage,Network Egress,asia-south1,340.27,11.91,0.0,USD
+2026-11-09,project-gamma,GKE,Node Compute,europe-west1,464.86,144.11,0.0,USD
+2026-11-11,project-alpha,Cloud Run,Requests,europe-west1,486.08,43.75,0.0,USD
+2026-11-11,project-alpha,Cloud Run,Memory Allocation,europe-west1,463.63,41.73,2.09,USD
+2026-11-11,project-alpha,GKE,Node Compute,europe-west1,51.23,15.88,0.0,USD
+2026-11-11,project-beta,Cloud Run,Requests,us-central1,453.93,40.85,4.08,USD
+2026-11-11,project-beta,Cloud Storage,Network Egress,us-central1,82.48,2.89,0.14,USD
+2026-11-11,project-data,Cloud Run,Memory Allocation,us-east1,433.0,38.97,0.0,USD
+2026-11-11,project-data,GKE,Node Compute,europe-west1,81.96,25.41,0.0,USD
+2026-11-12,project-alpha,BigQuery,Streaming Insert,us-east1,140.78,25.34,0.0,USD
+2026-11-12,project-beta,Cloud Run,Memory Allocation,europe-west1,173.47,15.61,1.56,USD
+2026-11-12,project-beta,Cloud Storage,Network Egress,asia-south1,141.87,4.97,0.5,USD
+2026-11-13,project-alpha,Cloud Run,Requests,us-east1,325.58,29.3,0.0,USD
+2026-11-13,project-gamma,GKE,Node Compute,europe-west1,221.86,68.78,6.88,USD
+2026-11-14,project-gamma,GKE,Persistent Volume,us-central1,306.52,95.02,0.0,USD
+2026-11-14,project-gamma,GKE,Cluster Management,europe-west1,255.18,79.11,0.0,USD
+2026-11-15,project-alpha,Compute Engine,Persistent Disk,us-central1,259.51,108.99,0.0,USD
+2026-11-15,project-beta,Compute Engine,Persistent Disk,europe-west1,142.91,60.02,0.0,USD
+2026-11-15,project-beta,Compute Engine,Persistent Disk,us-central1,372.73,156.55,23.48,USD
+2026-11-16,project-alpha,Cloud SQL,SSD Storage,us-central1,212.52,116.89,11.69,USD
+2026-11-16,project-beta,BigQuery,Streaming Insert,us-central1,194.36,34.98,0.0,USD
+2026-11-16,project-gamma,Compute Engine,GPU Instance,us-central1,399.13,167.63,16.76,USD
+2026-11-17,project-alpha,Cloud Run,CPU Allocation,asia-south1,248.41,22.36,2.24,USD
+2026-11-17,project-data,Cloud Storage,Network Egress,asia-south1,282.65,9.89,0.0,USD
+2026-11-17,project-data,Compute Engine,GPU Instance,us-central1,486.69,204.41,10.22,USD
+2026-11-17,project-gamma,Cloud Storage,Standard Storage,us-central1,300.3,10.51,0.0,USD
+2026-11-18,project-alpha,Cloud SQL,SSD Storage,us-east1,47.38,26.06,3.91,USD
+2026-11-18,project-beta,BigQuery,Analysis,europe-west1,441.41,79.45,0.0,USD
+2026-11-18,project-data,BigQuery,Streaming Insert,europe-west1,469.92,84.59,0.0,USD
+2026-11-18,project-data,Cloud SQL,SSD Storage,us-east1,140.93,77.51,0.0,USD
+2026-11-18,project-data,Cloud SQL,Instance RAM,asia-south1,413.74,227.56,22.76,USD
+2026-11-18,project-gamma,Cloud Run,CPU Allocation,asia-south1,14.59,1.31,0.13,USD
+2026-11-19,project-data,Cloud Run,CPU Allocation,us-east1,151.87,13.67,0.0,USD
+2026-11-19,project-data,Cloud Run,Memory Allocation,europe-west1,96.26,8.66,0.0,USD
+2026-11-19,project-data,GKE,Cluster Management,us-east1,462.34,143.33,21.5,USD
+2026-11-19,project-gamma,Cloud Storage,Nearline Storage,europe-west1,447.05,15.65,0.0,USD
+2026-11-20,project-alpha,Cloud Run,Memory Allocation,europe-west1,109.04,9.81,0.98,USD
+2026-11-20,project-alpha,Cloud SQL,SSD Storage,europe-west1,466.22,256.42,0.0,USD
+2026-11-20,project-beta,Cloud Storage,Standard Storage,us-central1,27.88,0.98,0.05,USD
+2026-11-20,project-data,Cloud Run,Requests,us-east1,246.67,22.2,0.0,USD
+2026-11-20,project-data,Cloud SQL,Instance RAM,us-east1,42.62,23.44,3.52,USD
+2026-11-20,project-gamma,GKE,Node Compute,europe-west1,215.62,66.84,10.03,USD
+2026-11-21,project-alpha,Cloud Run,Memory Allocation,us-east1,131.09,11.8,1.77,USD
+2026-11-21,project-data,Cloud Run,Memory Allocation,us-east1,258.03,23.22,3.48,USD
+2026-11-22,project-beta,Compute Engine,VM Instance,us-east1,270.46,113.59,0.0,USD
+2026-11-22,project-data,Compute Engine,Persistent Disk,us-central1,219.59,92.23,0.0,USD
+2026-11-22,project-gamma,Cloud SQL,SSD Storage,us-central1,361.28,198.7,0.0,USD
+2026-11-23,project-beta,Cloud Storage,Network Egress,us-central1,180.07,6.3,0.63,USD
+2026-11-23,project-beta,Compute Engine,Persistent Disk,europe-west1,83.08,34.89,3.49,USD
+2026-11-24,project-alpha,Cloud Storage,Standard Storage,europe-west1,58.51,2.05,0.0,USD
+2026-11-24,project-beta,BigQuery,Analysis,us-east1,439.61,79.13,0.0,USD
+2026-11-24,project-beta,Cloud Storage,Network Egress,asia-south1,50.0,1.75,0.0,USD
+2026-11-25,project-beta,BigQuery,Active Storage,europe-west1,172.06,30.97,1.55,USD
+2026-11-25,project-data,BigQuery,Streaming Insert,europe-west1,85.51,15.39,0.0,USD
+2026-11-25,project-data,Cloud SQL,SSD Storage,europe-west1,485.68,267.12,0.0,USD
+2026-11-26,project-alpha,BigQuery,Analysis,europe-west1,110.25,19.84,0.99,USD
+2026-11-26,project-data,GKE,Cluster Management,europe-west1,74.12,22.98,3.45,USD
+2026-11-27,project-alpha,Cloud Run,Requests,asia-south1,241.1,21.7,0.0,USD
+2026-11-27,project-alpha,Cloud Storage,Standard Storage,asia-south1,180.38,6.31,0.32,USD
+2026-11-27,project-beta,Cloud Run,Requests,asia-south1,324.72,29.22,1.46,USD
+2026-11-27,project-beta,Cloud SQL,Instance vCPU,us-east1,488.22,268.52,0.0,USD
+2026-11-27,project-beta,Compute Engine,GPU Instance,europe-west1,392.28,164.76,8.24,USD
+2026-11-27,project-gamma,Cloud Run,Requests,asia-south1,210.81,18.97,0.0,USD
+2026-11-28,project-alpha,Cloud Run,Memory Allocation,europe-west1,336.09,30.25,1.51,USD
+2026-11-28,project-beta,Cloud Storage,Network Egress,asia-south1,29.86,1.05,0.0,USD
+2026-11-28,project-beta,Compute Engine,Persistent Disk,asia-south1,39.64,16.65,2.5,USD
+2026-11-28,project-gamma,Cloud Storage,Nearline Storage,us-east1,437.87,15.33,0.0,USD
+2026-11-29,project-alpha,Cloud SQL,Instance vCPU,us-central1,484.65,266.56,0.0,USD
+2026-11-29,project-alpha,Compute Engine,Persistent Disk,us-east1,205.18,86.18,0.0,USD
+2026-11-29,project-beta,Compute Engine,VM Instance,us-central1,172.35,72.39,7.24,USD
+2026-11-29,project-data,GKE,Node Compute,us-central1,119.58,37.07,5.56,USD
+2026-11-29,project-gamma,Cloud Run,Requests,asia-south1,156.16,14.05,1.41,USD
+2026-11-30,project-alpha,GKE,Persistent Volume,us-central1,35.0,10.85,1.63,USD
+2026-11-30,project-beta,GKE,Node Compute,us-east1,368.23,114.15,17.12,USD
+2026-11-30,project-data,Cloud SQL,Instance RAM,us-central1,249.68,137.32,0.0,USD
+2026-12-01,project-beta,Cloud Storage,Nearline Storage,europe-west1,156.07,5.46,0.0,USD
+2026-12-02,project-beta,Cloud Run,CPU Allocation,us-central1,446.87,40.22,0.0,USD
+2026-12-02,project-beta,Cloud Storage,Network Egress,asia-south1,125.28,4.38,0.22,USD
+2026-12-03,project-alpha,Cloud SQL,SSD Storage,us-east1,359.43,197.69,29.65,USD
+2026-12-03,project-data,BigQuery,Active Storage,asia-south1,350.12,63.02,6.3,USD
+2026-12-03,project-data,Cloud Run,CPU Allocation,asia-south1,227.78,20.5,0.0,USD
+2026-12-03,project-gamma,Compute Engine,GPU Instance,us-east1,80.66,33.88,0.0,USD
+2026-12-04,project-alpha,Cloud Storage,Network Egress,us-central1,426.41,14.92,0.0,USD
+2026-12-04,project-gamma,BigQuery,Analysis,europe-west1,123.15,22.17,1.11,USD
+2026-12-04,project-gamma,Cloud SQL,Instance vCPU,us-east1,151.64,83.4,0.0,USD
+2026-12-05,project-alpha,Cloud SQL,SSD Storage,europe-west1,246.86,135.77,0.0,USD
+2026-12-05,project-beta,Cloud Run,Memory Allocation,europe-west1,405.67,36.51,0.0,USD
+2026-12-05,project-beta,GKE,Cluster Management,asia-south1,192.83,59.78,8.97,USD
+2026-12-05,project-data,Compute Engine,VM Instance,us-central1,51.38,21.58,0.0,USD
+2026-12-05,project-gamma,Compute Engine,VM Instance,us-central1,294.17,123.55,12.36,USD
+2026-12-06,project-beta,BigQuery,Streaming Insert,asia-south1,55.78,10.04,0.0,USD
+2026-12-06,project-beta,Cloud Storage,Standard Storage,us-central1,355.38,12.44,0.0,USD
+2026-12-06,project-data,Cloud Storage,Standard Storage,us-central1,157.59,5.52,0.0,USD
+2026-12-06,project-gamma,BigQuery,Streaming Insert,asia-south1,139.1,25.04,0.0,USD
+2026-12-06,project-gamma,Cloud SQL,SSD Storage,asia-south1,449.42,247.18,12.36,USD
+2026-12-06,project-gamma,Cloud Storage,Standard Storage,us-east1,411.79,14.41,0.0,USD
+2026-12-06,project-gamma,Cloud Storage,Network Egress,asia-south1,482.36,16.88,1.69,USD
