@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .env
 .DS_Store
+project-2-api/terraform/.terraform.lock.hcl
+project-2-api/terraform/.terraform/providers/registry.terraform.io/hashicorp/google/7.46.2/darwin_arm64/LICENSE.txt
+project-2-api/terraform/.terraform/providers/registry.terraform.io/hashicorp/google/7.46.2/darwin_arm64/terraform-provider-google_v7.46.2_x5
