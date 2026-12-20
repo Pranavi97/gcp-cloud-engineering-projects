@@ -1,5 +1,6 @@
 from flask import Flask, jsonify
 import csv
+import os
 app = Flask(__name__)
 
 def load_billing_data():
@@ -100,9 +101,6 @@ def daily_cost():
 
 def calculate_daily_cost_by_service():
     service_daily_cost={}
-    average_cost_by_service={}
-    threshold_by_service={}
-    anomalies=[]
     for records in billing_data:
         service=records["service"]
         usage_date=records["usage_date"]
@@ -115,26 +113,38 @@ def calculate_daily_cost_by_service():
         else:
             service_daily_cost[service]={}
             service_daily_cost[service][usage_date]=cost
-    for service in service_daily_cost:
-        daily_cost=service_daily_cost[service]
-        length_of_service=len(daily_cost)
-        average_cost_by_service[service]=round(sum(daily_cost.values())/length_of_service,2)
-        threshold_by_service[service]=round(average_cost_by_service[service]*1.5,2)
-        for usage_date, cost in daily_cost.items():
-            if cost > threshold_by_service[service]:
-                anomalies.append({
-                    "service":service,
-                    "date": usage_date,
-                    "actual_cost": cost,
-                    "threshold": threshold_by_service[service]
-                })
         
         
     return service_daily_cost
 
+@app.route("/cost/anomalies", methods=["GET"])
+def anomaly_detection():
+    service_daily_cost=calculate_daily_cost_by_service()
+    average_cost_by_service={}
+    threshold_by_service={}
+    anomalies=[]
+    for service in service_daily_cost:
+            daily_cost=service_daily_cost[service]
+            length_of_service=len(daily_cost)
+            average_cost_by_service[service]=round(sum(daily_cost.values())/length_of_service,2)
+            threshold_by_service[service]=round(average_cost_by_service[service]*1.5,2)
+            for usage_date, cost in daily_cost.items():
+                if cost > threshold_by_service[service]:
+                    anomalies.append({
+                        "service":service,
+                        "date": usage_date,
+                        "actual_cost": round(cost,2),
+                        "threshold": threshold_by_service[service]
+                    })
+    return jsonify({
+    "average_cost_by_service": average_cost_by_service,
+    "threshold_by_service": threshold_by_service,
+    "anomalies": anomalies
+})
 
     
 
 
 if __name__=="__main__":
-    app.run(host="0.0.0.0", port=8080, debug=True)
+    port = int(os.environ.get("PORT", 8080))
+    app.run(host="0.0.0.0", port=port)
