@@ -85,15 +85,55 @@ def daily_cost():
     average_daily_cost=sum(daily_cost.values())/len(daily_cost)
     highest_daily_cost=max(daily_cost.values())
     highest_spending_day = max(daily_cost, key=daily_cost.get)
+    lowest_daily_cost=min(daily_cost.values())
+    lowest_spending_day=min(daily_cost,key=daily_cost.get )
 
         
     return jsonify({
         "daily_wise_cost": daily_cost,
         "average_daily_cost": round(average_daily_cost,2),
         "highest_spending_day": highest_spending_day,
-        "highest_spending_cost": highest_daily_cost
+        "highest_spending_cost": highest_daily_cost,
+        "lowest_spending_day": lowest_spending_day,
+        "lowest_spending_cost": lowest_daily_cost
     })
 
+def calculate_daily_cost_by_service():
+    service_daily_cost={}
+    average_cost_by_service={}
+    threshold_by_service={}
+    anomalies=[]
+    for records in billing_data:
+        service=records["service"]
+        usage_date=records["usage_date"]
+        cost=records["cost"]
+        if service in service_daily_cost:
+            if usage_date in service_daily_cost[service]:
+                service_daily_cost[service][usage_date]+=cost
+            else:
+                service_daily_cost[service][usage_date]=cost
+        else:
+            service_daily_cost[service]={}
+            service_daily_cost[service][usage_date]=cost
+    for service in service_daily_cost:
+        daily_cost=service_daily_cost[service]
+        length_of_service=len(daily_cost)
+        average_cost_by_service[service]=round(sum(daily_cost.values())/length_of_service,2)
+        threshold_by_service[service]=round(average_cost_by_service[service]*1.5,2)
+        for usage_date, cost in daily_cost.items():
+            if cost > threshold_by_service[service]:
+                anomalies.append({
+                    "service":service,
+                    "date": usage_date,
+                    "actual_cost": cost,
+                    "threshold": threshold_by_service[service]
+                })
+        
+        
+    return service_daily_cost
+
+
+    
 
 
 if __name__=="__main__":
